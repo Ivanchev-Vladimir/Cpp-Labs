@@ -1,6 +1,3 @@
-Fast fox jumps.
-Lazy dog is asleep.
-Winter is coming very soon.
-It is cold. We need warm tea.
-Coffee helps too.
-All tests pass. End.
+Short one.
+This is a medium sentence.
+End.

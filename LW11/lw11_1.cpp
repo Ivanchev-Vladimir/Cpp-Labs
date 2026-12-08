@@ -1,5 +1,4 @@
 #include <cctype>
-#include <cstdio>
 #include <fstream>
 #include <iostream>
 #include <ostream>
